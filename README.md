@@ -19,3 +19,6 @@ Chaque condition comporte deux répétitions (R1 et R2).
 Licence
 
 MIT License
+## Licence
+
+Ce projet est distribué sous licence MIT.
