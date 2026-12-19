@@ -19,3 +19,8 @@ Chaque condition comporte deux répétitions (R1 et R2).
 Licence
 
 MIT License
+
+## Contribution
+
+Les contributions sont les bienvenues.
+Toute amélioration peut être proposée via une Pull Request.
